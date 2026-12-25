@@ -39,9 +39,11 @@ time{font-size:1.1rem;font-style:italic}h3{font-size:1.6rem;margin:4px 0 8px}.tl
 .card{background:var(--ivory);padding:28px;border:1px solid #C8A49F88;position:relative;box-shadow:0 10px 30px #4D0E130f}.card:hover{box-shadow:0 18px 40px #4D0E1326}
 .proj{display:grid;grid-template-columns:1fr 1fr;gap:5vw;align-items:center;padding:50px 0;border-top:1px solid #C8A49F66}
 .proj:nth-of-type(even) .shot{order:2}
-.shot{min-height:320px;background:var(--ivory);color:var(--wine);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:30px;overflow:hidden}
-.bars{display:flex;align-items:flex-end;gap:14px;height:200px;width:80%;border-bottom:1px solid var(--wine);margin-bottom:14px}
-.bars i{flex:1;height:var(--h);background:var(--pink);transform-origin:bottom;transition:transform .6s}.proj:hover .bars i{transform:scaleY(1.12)}
+.shot{min-height:320px;background:var(--ivory);color:var(--wine);display:flex;flex-direction:column;justify-content:center;align-items:stretch;padding:18px;overflow:hidden}
+.shot-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;width:100%;align-items:center}
+.shot-gallery img,.shot>img{display:block;width:100%;height:245px;object-fit:contain;background:var(--ivory)}
+.shot>img{height:270px}
+@media(max-width:720px){.shot-gallery{grid-template-columns:1fr}.shot-gallery img{height:210px}.shot>img{height:230px}}
 .num{font-size:4rem;color:var(--pink)}dt{font-size:11px;text-transform:uppercase;letter-spacing:.18em;margin-top:12px;opacity:.75}
 .cert .rm{display:none;position:absolute;right:12px;top:8px;border:0;background:none;font-size:22px;color:var(--wine)}.editing .rm{display:block}
 #addc{display:none;margin-top:20px}.editing #addc{display:inline-block}.wins{margin-top:50px;list-style:none;columns:2 320px;column-gap:40px}.wins li{break-inside:avoid;border-bottom:1px solid var(--pink);padding:14px 0}
@@ -139,7 +141,7 @@ section.story{height:400vh}
 
 <section id="projects" class="dark"><div class="hd r"><h2 data-split="w">Featured Projects</h2><i class="rule"></i><p>Connecting analysis to practical business decisions.</p></div>
 
-<article class="proj r"><div class="shot"><div class="bars" aria-hidden="true"><i style="--h:40%"></i><i style="--h:65%"></i><i style="--h:50%"></i><i style="--h:85%"></i><i style="--h:70%"></i></div><span class="ph">[Forecast chart]</span></div><div><span class="num">01</span><h3>Sales Forecasting: Retail Superstore</h3><dl>
+<article class="proj r"><div class="shot" aria-label="Graphs from the Retail Superstore sales forecasting project"><div class="shot-gallery"><img src="superstore-category-sales.svg" alt="Superstore sales by product category" loading="lazy"><img src="superstore-region-sales.svg" alt="Superstore sales by region" loading="lazy"><img src="superstore-seasonal-sales.svg" alt="Superstore sales by month and seasonality" loading="lazy"></div></div><div><span class="num">01</span><h3>Sales Forecasting: Retail Superstore</h3><dl>
 <dt>Business problem</dt><dd>Unpredictable monthly sales make inventory, staffing and marketing planning difficult, creating risks of overstocking in slower months and stockouts in peak months.</dd>
 <dt>Objective</dt><dd>Analyse historical sales patterns and forecast monthly sales; compare Linear Regression and Random Forest to support demand planning.</dd>
 <dt>Tools</dt><dd>Python, Google Colab, pandas, Matplotlib, scikit-learn</dd>
@@ -151,7 +153,7 @@ section.story{height:400vh}
 <dt>Links</dt><dd><a href="Business-Analytics-CA1-Superstore-Sales-Forecasting.pdf" target="_blank" rel="noopener">Project report (PDF)</a> · <a href="https://colab.research.google.com/drive/1AI_yIgR4CtNI_C88xqqiyaqaYi14oqj-?usp=sharing" target="_blank" rel="noopener">Google Colab notebook</a></dd>
 </dl></div></article>
 
-<article class="proj r"><div class="shot"><div class="bars" aria-hidden="true"><i style="--h:55%"></i><i style="--h:72%"></i><i style="--h:48%"></i><i style="--h:88%"></i><i style="--h:64%"></i></div><span class="ph">[Cost of capital comparison]</span></div><div><span class="num">02</span><h3>Cost of Capital Research Paper</h3><dl>
+<article class="proj r"><div class="shot" aria-label="WACC comparison graph from the Cost of Capital research paper"><img src="cost-of-capital-wacc-comparison.svg" alt="Weighted average cost of capital comparison for Mahindra and Mahindra, Maruti Suzuki and Tata Motors" loading="lazy"></div><div><span class="num">02</span><h3>Cost of Capital Research Paper</h3><dl>
 <dt>Objective</dt><dd>Co-authored a comparative analysis of the cost of capital of Mahindra &amp; Mahindra, Maruti Suzuki India and Tata Motors / Tata Motors Passenger Vehicles over FY2023–24 to FY2025–26.</dd>
 <dt>Course</dt><dd>Corporate Finance – I · Group Assignment · September 2026</dd>
 <dt>Approach</dt><dd>Secondary-data, descriptive and comparative quantitative study using standalone financial disclosures, market data and government security yields. Estimated cost of equity using CAPM, post-tax cost of debt using a synthetic-rating approach, and WACC using market-value-based capital weights.</dd>
